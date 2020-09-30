@@ -86,7 +86,7 @@ The user can use various calls to get reminders of whose turn it is in the draft
 
 ## UML Diagram
 
-![uml_diagram](https://class-git.engineering.uiowa.edu/swd2020/team05_swd/raw/master/FantasySports/FantasySports_UML.png)
+![uml_diagram](https://raw.githubusercontent.com/rdfarwell/Software-Design-Final-Spring-2020/master/FantasySports/FantasySports_UML.png)
 
 ## Source Code
 
