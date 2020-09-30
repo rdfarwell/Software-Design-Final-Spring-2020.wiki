@@ -90,4 +90,4 @@ The user can use various calls to get reminders of whose turn it is in the draft
 
 ## Source Code
 
-[Click here to view source code](https://class-git.engineering.uiowa.edu/swd2020/team05_swd/tree/master/FantasySports/src)
+[Click here to view source code](https://github.com/rdfarwell/Software-Design-Final-Spring-2020/tree/master/FantasySports/src)
